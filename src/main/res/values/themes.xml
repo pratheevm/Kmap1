@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme -->
+    <style name="Base.Theme.KMAP" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your theme here -->
+        <!-- Example: <item name="colorPrimary">@color/purple_500</item> -->
+    </style>
+
+    <!-- App theme -->
+    <style name="Theme.KMAP" parent="Base.Theme.KMAP" />
+</resources>
